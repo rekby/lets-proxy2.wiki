@@ -1,4 +1,4 @@
-# v0.20.4, date 2019-0522
+# v0.20.4, date 2019-05-22
 * Fix .json metadata file names
 
 # v0.20.3, date 2019-05-20
