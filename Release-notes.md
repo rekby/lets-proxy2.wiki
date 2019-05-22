@@ -1,10 +1,12 @@
+# v0.20.4, date 2019-0522
+* Fix .json metadata file names
+
 # v0.20.3, date 2019-05-20
 + Add support json metadata
 * Fix ignored issue cert timeout from config
 * Remove AutoIssueForSubdomains from default config - becouse customization doesn't support now
 
 # v0.20.2, date 2019-05-13
-
 Initial usable version.
 Features:
 * http-01 and tls-alpn-01 validation
